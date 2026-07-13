@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Spots - 차박 캠퍼</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { 'deep-green': '#2C5F2D', 'sky-blue': '#87CEEB', 'light-sky': '#E0F2FE', 'text-dark': '#1E3920' }, fontFamily: { sans: ['"Noto Sans KR"', 'sans-serif'] } } } }
+    </script>
+    <style>
+        .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .section-title::after { content: ''; display: block; width: 50px; height: 3px; background-color: #87CEEB; margin: 10px auto 0; }
+    </style>
+</head>
+<body class="bg-white text-text-dark font-sans leading-relaxed pt-20 flex flex-col min-h-screen">
+
+    <header class="bg-white/90 fixed w-full top-0 z-50 flex justify-between items-center py-4 px-8 shadow-sm">
+        <a href="index.html" class="text-2xl font-bold text-deep-green tracking-wide">Nature & Drive</a>
+        <nav>
+            <ul class="flex gap-8">
+                <li><a href="index.html" class="text-text-dark hover:text-sky-blue transition-colors">Home</a></li>
+                <li><a href="gear.html" class="text-text-dark hover:text-sky-blue transition-colors">My Gear</a></li>
+                <li><a href="food.html" class="text-text-dark hover:text-sky-blue transition-colors">Food</a></li>
+                <li><a href="spots.html" class="text-sky-blue font-bold">Spots</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-grow py-20 px-8 md:px-20 max-w-7xl mx-auto w-full">
+        <h2 class="text-4xl text-deep-green text-center font-bold mb-12 section-title fade-in">Favorite Spots</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 fade-in">
+            <div class="h-64 rounded-2xl overflow-hidden relative group">
+                <img src="img/숲속캠핑.jpg" alt="숲속 캠핑" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-deep-green/90 to-transparent text-white">
+                    <h4 class="text-lg font-bold">울창한 소나무 숲</h4>
+                </div>
+            </div>
+            <div class="h-64 rounded-2xl overflow-hidden relative group">
+                <img src="img/일중리.jpg" alt="조용한 호숫가" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-deep-green/90 to-transparent text-white">
+                    <h4 class="text-lg font-bold">조용한 호숫가</h4>
+                </div>
+            </div>
+            <div class="h-64 rounded-2xl overflow-hidden relative group">
+                <img src="img/송계어촌.jpg" alt="붉게 물든 노을이 빛나는 밤" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-deep-green/90 to-transparent text-white">
+                    <h4 class="text-lg font-bold">붉게 물든 노을이 빛나는 밤</h4>
+                </div>
+            </div>
+            <div class="h-64 rounded-2xl overflow-hidden relative group">
+                <img src="img/고창동호2.jpg" alt="푸른 파도가 멋진 아침" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-deep-green/90 to-transparent text-white">
+                    <h4 class="text-lg font-bold">푸른 파도가 멋진 아침</h4>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-deep-green text-white text-center py-8">
+        <p>© 2026 Camper Kelly. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

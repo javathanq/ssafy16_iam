@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camping Food - 차박 캠퍼</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { 'deep-green': '#2C5F2D', 'sky-blue': '#87CEEB', 'light-sky': '#E0F2FE', 'text-dark': '#1E3920' }, fontFamily: { sans: ['"Noto Sans KR"', 'sans-serif'] } } } }
+    </script>
+    <style>
+        .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .section-title::after { content: ''; display: block; width: 50px; height: 3px; background-color: #87CEEB; margin: 10px auto 0; }
+    </style>
+</head>
+<body class="bg-light-sky text-text-dark font-sans leading-relaxed pt-20 flex flex-col min-h-screen">
+
+    <header class="bg-white/90 fixed w-full top-0 z-50 flex justify-between items-center py-4 px-8 shadow-sm">
+        <a href="index.html" class="text-2xl font-bold text-deep-green tracking-wide">Nature & Drive</a>
+        <nav>
+            <ul class="flex gap-8">
+                <li><a href="index.html" class="text-text-dark hover:text-sky-blue transition-colors">Home</a></li>
+                <li><a href="gear.html" class="text-text-dark hover:text-sky-blue transition-colors">My Gear</a></li>
+                <li><a href="food.html" class="text-sky-blue font-bold">Food</a></li>
+                <li><a href="spots.html" class="text-text-dark hover:text-sky-blue transition-colors">Spots</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-grow py-20 px-8 md:px-20 max-w-7xl mx-auto">
+        <h2 class="text-4xl text-deep-green text-center font-bold mb-12 section-title fade-in">Camping Food</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 fade-in">
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition-transform duration-300 group">
+                <div class="h-56 overflow-hidden">
+                    <img src="img/food_삼겹숯불.jpg" alt="그리들 바베큐" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl text-deep-green font-bold mb-3">🥩 자연 속 바베큐</h3>
+                    <p class="text-gray-600 text-sm">자연의 ASMR을 배경 삼아 그리들 위에서 굽는 고기는 차박의 완벽한 하이라이트입니다.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition-transform duration-300 group">
+                <div class="h-56 overflow-hidden">
+                    <img src="img/food_라면.jpg" alt="캠핑장 라면" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl text-deep-green font-bold mb-3">🍜 아침을 깨우는 캠핑 라면</h3>
+                    <p class="text-gray-600 text-sm">차가운 숲속 공기를 맞으며 끓여 먹는 얼큰한 라면의 맛은 별점 5개로도 모자랍니다.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition-transform duration-300 group">
+                <div class="h-56 overflow-hidden">
+                    <img src="img/food_coffee.jpg" alt="모닝 커피" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl text-deep-green font-bold mb-3">☕ 숲속 카페, 핸드드립</h3>
+                    <p class="text-gray-600 text-sm">경치를 바라보며 여유롭게 원두를 갈아 내리는 커피 한 잔으로 하루의 에너지를 충전합니다.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:-translate-y-2 transition-transform duration-300 group">
+                <div class="h-56 overflow-hidden">
+                    <img src="img/food_보드카.jpg" alt="시원한 보드카" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl text-deep-green font-bold mb-3">🍺 시원한 보드카 한병</h3>
+                    <p class="text-gray-600 text-sm">저녁 노을 바다를 바라보며, 시원하게 좋아하는 보드카 한병으로 하루를 마감해봅니다.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-deep-green text-white text-center py-8">
+        <p>© 2026 Camper Kelly. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

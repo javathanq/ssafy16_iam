@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>차박 캠퍼 자기소개서 - 메인</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'deep-green': '#2C5F2D',
+                        'sky-blue': '#87CEEB',
+                        'light-sky': '#E0F2FE',
+                        'text-dark': '#1E3920',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans KR"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 커스텀 페이드인 애니메이션 */
+        .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .section-title::after { content: ''; display: block; width: 50px; height: 3px; background-color: #87CEEB; margin: 10px auto 0; }
+    </style>
+</head>
+<body class="bg-light-sky text-text-dark font-sans leading-relaxed">
+
+    <header class="bg-white/90 fixed w-full top-0 z-50 flex justify-between items-center py-4 px-8 shadow-sm">
+        <a href="index.html" class="text-2xl font-bold text-deep-green tracking-wide">Nature & Drive</a>
+        <nav>
+            <ul class="flex gap-8">
+                <li><a href="index.html" class="text-text-dark hover:text-sky-blue transition-colors">Home</a></li>
+                <li><a href="gear.html" class="text-text-dark hover:text-sky-blue transition-colors">My Gear</a></li>
+                <li><a href="food.html" class="text-text-dark hover:text-sky-blue transition-colors">Food</a></li>
+                <li><a href="spots.html" class="text-text-dark hover:text-sky-blue transition-colors">Spots</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="h-screen flex flex-col justify-center items-center text-center text-white px-5 bg-cover bg-center" 
+             style="background-image: linear-gradient(rgba(44, 95, 45, 0.7), rgba(135, 206, 235, 0.5)), url('img/호수뷰.jpg');">
+        <h1 class="text-5xl md:text-6xl font-bold mb-4 drop-shadow-md fade-in">길 끝에서 만나는 나만의 휴식처</h1>
+        <p class="text-lg md:text-xl max-w-2xl mb-8 fade-in">안녕하세요! 자연 속에서 에너지를 얻고, 차박을 통해 새로운 길을 개척하는 새내기 개발자 Kelly 입니다.</p>
+    </section>
+
+    <section class="py-20 px-8 md:px-20">
+        <h2 class="text-4xl text-deep-green text-center font-bold mb-12 section-title fade-in">About Me</h2>
+        <div class="text-center max-w-3xl mx-auto fade-in">
+            <p class="mb-4">복잡한 도시를 벗어나 푸른 하늘(Blue Sky)과 깊은 숲(Deep Green)을 마주할 때 가장 큰 영감을 받습니다.</p>
+            <p>차박 캠핑은 저에게 단순한 취미를 넘어, 한정된 공간(차량) 안에서 최적의 시스템을 설계하고 효율적으로 문제를 해결하는 일종의 프로젝트와 같습니다. 개발을 할 때도, 텐트를 치고 장비를 세팅할 때처럼 꼼꼼하고 체계적으로 접근하는 것을 좋아합니다.</p>
+        </div>
+    </section>
+
+    <footer class="bg-deep-green text-white text-center py-8 mt-8">
+        <p>© 2026 Camper Kelly. All rights reserved.</p>
+        <p class="text-sm mt-2 text-sky-blue">Email: khim98@gmail.com | GitHub: @javathanq</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
